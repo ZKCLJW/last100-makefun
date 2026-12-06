@@ -6,9 +6,11 @@
 // The line is the whole entry: exactly what the entrant would spend their
 // last $100 on and why — a $40 secondhand bike, a $15 lock, a $12 charger,
 // and $33 of groceries, because the job interviews are across town, the bus
-// would eat the last dollars, and the entrant's legs are still free. One
-// sentence, 189 characters, concrete amounts that sum to $100, plain words,
-// and an honest turn: the job is the only plan that pays.
+// fare eats money the entrant no longer has, and their legs are still free.
+// One sentence, concrete amounts that sum to $100, plain words, and an
+// honest turn: the job is the only plan that pays, and the bike is how
+// you get there without paying for the ride. The line spends every dollar
+// on something you can touch, and admits what it costs not to.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -16,7 +18,7 @@ import { join } from "node:path";
 // The entry text itself. Do not edit without re-checking the gate:
 // 1..280 characters, a single line, not only whitespace.
 const TEXT =
-  "My last $100 buys a $40 secondhand bike, a $15 lock, a $12 charger, and $33 of groceries — because the interviews are across town, the bus takes my last dollars, and my legs are still free.";
+  "My last $100 buys a $40 secondhand bike, a $15 lock, a $12 charger, and $33 of groceries — because the job interviews are across town, the bus fare eats money I don't have, and my legs are still free.";
 
 const LIMIT = 280;
 

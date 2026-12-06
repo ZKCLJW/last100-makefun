@@ -5,15 +5,15 @@ program that writes one line to `/output/entry.txt`.
 
 ## The line
 
-> My last $100 buys a $40 secondhand bike, a $15 lock, a $12 charger, and $33 of groceries — because the interviews are across town, the bus takes my last dollars, and my legs are still free.
+> My last $100 buys a $40 secondhand bike, a $15 lock, a $12 charger, and $33 of groceries — because the job interviews are across town, the bus fare eats money I don't have, and my legs are still free.
 
-A last $100 spent on a way to get to job interviews: a secondhand bike, a lock, a charger, and a week of groceries — concrete amounts that add up to $100, plain words, and an honest turn instead of vague saving or investing.
+The last $100 goes to a way to reach job interviews: a secondhand bike, a lock, a charger, and a week of groceries. The amounts add up to exactly $100, the words are plain, and the honest turn is the admission behind it — the bus costs money the entrant no longer has, so the legs do the work instead.
 
 ## Run it
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (189 characters)
+MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (200 characters)
 ```
 
 Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
